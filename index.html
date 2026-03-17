@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>América Máquinas Pesadas</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial;}
+body{background:#f4f4f4;color:#333;}
+
+/* HEADER */
+header{
+background: linear-gradient(90deg,#009739,#002776,#b22234);
+color:white;
+padding:25px;
+text-align:center;
+}
+
+.logo{font-size:34px;font-weight:bold;}
+
+/* MENU */
+nav{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+background:#002776;
+}
+
+nav a{
+color:white;
+padding:14px;
+text-decoration:none;
+font-weight:bold;
+transition:0.3s;
+}
+
+nav a:hover{background:#009739;}
+
+/* HERO */
+.hero{
+background:url('https://images.unsplash.com/photo-1503387762-592deb58ef4e') center/cover no-repeat;
+height:400px;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+color:white;
+}
+
+.hero div{
+background:rgba(0,0,0,0.6);
+padding:30px;
+border-radius:12px;
+animation:fadeIn 1.5s;
+}
+
+@keyframes fadeIn{
+from{opacity:0;transform:translateY(30px);}
+to{opacity:1;}
+}
+
+/* CONTAINER */
+.container{padding:20px;}
+
+/* SECTIONS */
+.section{
+background:white;
+padding:25px;
+margin-bottom:25px;
+border-radius:12px;
+box-shadow:0 4px 10px rgba(0,0,0,0.2);
+animation:fadeIn 1s;
+}
+
+/* CARDS */
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:20px;
+}
+
+.card{
+background:#fafafa;
+border-radius:12px;
+overflow:hidden;
+transition:0.3s;
+}
+
+.card:hover{
+transform:scale(1.03);
+box-shadow:0 6px 15px rgba(0,0,0,0.3);
+}
+
+.card img{width:100%;height:180px;object-fit:cover;}
+
+.card div{padding:15px;}
+
+.card h3{color:#002776;margin-bottom:10px;}
+
+/* CONTATO */
+.contato{
+text-align:center;
+}
+
+.btn{
+display:inline-block;
+margin:10px;
+padding:15px 25px;
+border-radius:10px;
+color:white;
+text-decoration:none;
+font-weight:bold;
+transition:0.3s;
+}
+
+.whats{background:#25D366;}
+.insta{background:#E1306C;}
+.email{background:#002776;}
+
+.btn:hover{transform:scale(1.05);}
+
+/* FOOTER */
+footer{
+background:#002776;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+/* MOBILE */
+@media(max-width:600px){
+.hero{height:250px;}
+.logo{font-size:26px;}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">🇧🇷🇺🇸 América Máquinas Pesadas</div>
+<p>Atendimento Nacional • Qualidade • Equipamentos Profissionais</p>
+</header>
+
+<nav>
+<a href="#servicos">Serviços</a>
+<a href="#empresa">Empresa</a>
+<a href="#precos">Preços</a>
+<a href="#contato">Contato</a>
+</nav>
+
+<section class="hero">
+<div>
+<h1>Especialistas em Máquinas Pesadas</h1>
+<p>Terraplanagem • Escavação • Represas • Infraestrutura</p>
+</div>
+</section>
+
+<div class="container">
+
+<!-- SERVIÇOS -->
+<div class="section" id="servicos">
+<h2>🚜 Serviços Profissionais</h2>
+
+<div class="cards">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1581090700227-1e8dbaaf1d9f">
+<div>
+<h3>Terraplanagem</h3>
+<p>Nivelamento, compactação e preparação de solo para qualquer tipo de obra.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1590608897129-79da98d15969">
+<div>
+<h3>Escavações</h3>
+<p>Escavações profundas, valas técnicas e fundações com precisão.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb">
+<div>
+<h3>Lagos • Represas • Açudes</h3>
+<p>Construção de reservatórios de água para fazendas e projetos.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5">
+<div>
+<h3>Locação de Máquinas</h3>
+<p>Escavadeiras, tratores e caminhões com operador.</p>
+</div>
+</div>
+
+</div>
+</div>
+
+<!-- EMPRESA -->
+<div class="section" id="empresa">
+<h2>🏗 Sobre a América</h2>
+
+<p>
+A América Máquinas Pesadas atua em todo o Brasil com serviços de alta qualidade em obras de grande porte.
+Trabalhamos com equipamentos modernos e profissionais qualificados.
+</p>
+
+<br>
+
+<h3>Diferenciais</h3>
+<ul>
+<li>✔ Atendimento nacional</li>
+<li>✔ Equipamentos modernos</li>
+<li>✔ Serviços personalizados</li>
+<li>✔ Execução rápida e segura</li>
+<li>✔ Orçamento sob avaliação e a combinar</li>
+</ul>
+
+</div>
+
+<!-- PREÇOS -->
+<div class="section" id="precos">
+<h2>💰 Preços Médios</h2>
+
+<p>Valores podem variar conforme o projeto.</p>
+
+<ul>
+<li>Escavadeira: R$ 180 a R$ 350 / hora</li>
+<li>Retroescavadeira: R$ 120 a R$ 250 / hora</li>
+<li>Terraplanagem: R$ 8 a R$ 25 m²</li>
+<li>Represas e grandes obras: Sob avaliação</li>
+</ul>
+
+</div>
+
+<!-- CONTATO -->
+<div class="section contato" id="contato">
+<h2>📞 Contato Direto</h2>
+
+<a class="btn whats" href="wa.me/+5562995222442" target="_blank">
+📱 WhatsApp
+</a>
+
+<a class="btn insta" href="https://www.instagram.com/americasolucoeseservicos/?utm_source=ig_web_button_share_sheet" target="_blank">
+📸 Instagram
+</a>
+
+<a class="btn email" href="mailto:contato@americamaquinas.com">
+📧 Email
+</a>
+
+</div>
+
+</div>
+
+<footer>
+<p>© 2026 América Máquinas Pesadas • Atendimento Nacional</p>
+</footer>
+
+</body>
+</html>
